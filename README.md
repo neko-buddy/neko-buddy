@@ -19,8 +19,6 @@
 
 ## ダウンロードと起動
 
-> **まもなく公開します。** いまは公開の準備中で、まだダウンロードできません。
-
 1. [Releases](https://github.com/neko-buddy/neko-buddy/releases/latest) から `neko-buddy-<バージョン>-win-x64.zip` をダウンロードします
 2. zip を右クリック →「すべて展開」で展開します
 3. 展開したフォルダの中の `neko-buddy.exe` をダブルクリックすると、猫が画面の右下に現れます
